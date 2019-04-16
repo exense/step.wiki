@@ -2,6 +2,52 @@
 
 ## Official Website : [http://step.exense.ch](http://step.exense.ch)
 
+## Roadmap 2019
+
+# Evaluation of the 2018 Roadmap
+
+_Evaluation done as of March 31st (a bit late, sorry)_
+
+| Goal | Completion % | Comment/Reason  | EE only |
+| ------------- |:-------------:| -----:| --:|
+| ** Devops **|
+| Common test plan format | 80 | Step Natural Language + PlanBuilder released. Only missing code or at least unit test generation for local debugging | |
+| New classes for client-side triggers | 100 | "STEPClient" released |X|
+| ** Mobile **|
+| Ability to test Android apps & browser | 100 | Accomplished Java agent + Appium, also offered as a Cloud service ||
+| Appium integration | 100 | Tested and now officially supported. No need for a dedicated plugin though.||
+| ** HTTP **|
+| HAR Replay | 30 | Achieved at a client, not officially integrated or supported yet. Official HTTP keywords offered as an alternative ||
+| Custom script generation| 0 | Abandoned for now. If anything happens in this department, it'll be through the HAR replay(er). ||
+| OOTB support of SSL contexts| 90 | Provided via our official HTTP keyword package. Just not officially released/OS'ed yet, but in use at clients. ||
+| Gatling & co | 0 | Not a high priority at this point. ||
+| ** Keyword dev **|
+| Helper classes | 60 | In use internally and at some clients, not officially released yet. ||
+| API Refactoring | 70 | Major improvements have been done. Inputs & Outputs still expected to change. API has now be desync'd from STEP for easier maintenance||
+| Starter kits | 100 | Sample projects implemented ||
+| Javadocs| 100 |||
+| ** Plans dev **|
+| Generic keywords| 80 | Mecanism implemented. Done in EE for broker, in progress for HTTP |X|
+| Plan templates | 100 | Available for import under Libraries in our docs ||
+| Refactoring of artefacts & new artefacts| 100 |||
+| Previous KW output reference| 100 |||
+| Init hooks| 0 | Can be handled in other ways, low prio||
+| ** Ops **|
+| Export/Import| 100 | Done for Plans ||
+| Data retention strategy | 100 | Done but can be improved ||
+| Admin view improvements | 0 | Could not do in time. || 
+| Self-Monitoring | 50 | Not published yet but new features in use as beta version at key clients. ||
+| ** Misc **|
+| Doc refactoring & migration | 60 | Should be released by May ||
+| Github status & widget | 0 | Low prio. ||
+| Artefact publication in Maven | 0 | Low prio. ||
+| ** Not in roadmap but done anyways **|
+| Resource manager |
+| Notifications |
+| Pupeteer |
+| Async support |
+| & much more (see release notes)... |
+
 ## Roadmap 2018
 
 
