@@ -4,7 +4,9 @@
 
 ## Roadmap 2019
 
-# Evaluation of the 2018 Roadmap
+* Coming soon
+
+## Evaluation of the 2018 Roadmap
 
 _Evaluation done as of March 31st (a bit late, sorry)_
 
